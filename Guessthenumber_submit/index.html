@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Guess The Number</title>
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <main class="container">
+    <h1>Guess The Number</h1>
+
+    <div class="row">
+      <label>
+        <input type="radio" name="mode" value="10" checked>
+        1 - 10
+      </label>
+      <label>
+        <input type="radio" name="mode" value="100">
+        1 - 100
+      </label>
+    </div>
+
+    <div class="row">
+      <input id="guessInput" type="number" placeholder="Enter your guess" />
+      <button id="guessBtn" class="btn">Guess</button>
+    </div>
+
+    <div id="feedback" class="feedback">Pick a range and start guessing!</div>
+
+    <div class="row info">
+      <div>Attempts: <span id="attempts">0</span></div>
+      <div id="reveal" class="reveal"></div>
+    </div>
+
+    <div class="row controls">
+      <button id="newGameBtn" class="btn secondary">New Game</button>
+      <button id="giveUpBtn" class="btn danger">Give Up</button>
+    </div>
+
+    <p class="note">Hints: Too High or Too Low. Press Enter to submit.</p>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
